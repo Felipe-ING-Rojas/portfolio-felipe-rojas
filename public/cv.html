@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV — Felipe Andrés Rojas Encalada | Ingeniero en Ejecución Informática</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-screen: #09090b;
+        --paper: #ffffff;
+        --ink: #0f172a;
+        --muted: #475569;
+        --subtle: #64748b;
+        --accent: #0e7490;
+        --accent-soft: #ecfeff;
+        --border: #e2e8f0;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        background: var(--bg-screen);
+        color: var(--ink);
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgba(9, 9, 11, 0.9);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid #27272a;
+        padding: 0.75rem 1.25rem;
+      }
+
+      .toolbar-inner {
+        max-width: 850px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+      }
+
+      .toolbar-brand {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.8rem;
+        color: #a1a1aa;
+      }
+
+      .toolbar-actions {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        font-family: inherit;
+        font-size: 0.85rem;
+        font-weight: 500;
+        padding: 0.5rem 0.95rem;
+        border-radius: 0.5rem;
+        text-decoration: none;
+        cursor: pointer;
+        transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      }
+
+      .btn-secondary {
+        background: #18181b;
+        color: #e4e4e7;
+        border: 1px solid #3f3f46;
+      }
+
+      .btn-secondary:hover {
+        background: #27272a;
+        border-color: #52525b;
+      }
+
+      .btn-primary {
+        background: #06b6d4;
+        color: #09090b;
+        border: 1px solid #06b6d4;
+        font-weight: 600;
+      }
+
+      .btn-primary:hover {
+        background: #22d3ee;
+      }
+
+      .page-wrap {
+        padding: 2rem 1rem 3rem;
+      }
+
+      .sheet {
+        max-width: 850px;
+        margin: 0 auto;
+        background: var(--paper);
+        border-radius: 0.75rem;
+        padding: 2.5rem 2.75rem;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      }
+
+      header.cv-header {
+        border-bottom: 2px solid var(--ink);
+        padding-bottom: 1.25rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .cv-name {
+        font-size: 1.85rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--ink);
+        line-height: 1.15;
+      }
+
+      .cv-title {
+        font-size: 1.05rem;
+        font-weight: 600;
+        color: var(--accent);
+        margin-top: 0.25rem;
+      }
+
+      .contact-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem 1.25rem;
+        margin-top: 0.85rem;
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+
+      .contact-grid a {
+        color: var(--ink);
+        text-decoration: none;
+        border-bottom: 1px solid transparent;
+      }
+
+      .contact-grid a:hover {
+        color: var(--accent);
+        border-bottom-color: var(--accent);
+      }
+
+      section {
+        margin-bottom: 1.45rem;
+      }
+
+      section:last-child {
+        margin-bottom: 0;
+      }
+
+      h2 {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.78rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--accent);
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 0.3rem;
+        margin-bottom: 0.85rem;
+      }
+
+      .summary {
+        font-size: 0.9rem;
+        color: #1e293b;
+        text-align: justify;
+      }
+
+      .entry {
+        margin-bottom: 1.1rem;
+        page-break-inside: avoid;
+      }
+
+      .entry:last-child {
+        margin-bottom: 0;
+      }
+
+      .entry-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+      }
+
+      .entry-role {
+        font-size: 0.96rem;
+        font-weight: 700;
+        color: var(--ink);
+      }
+
+      .entry-period {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.76rem;
+        color: var(--subtle);
+        white-space: nowrap;
+      }
+
+      .entry-org {
+        font-size: 0.86rem;
+        font-weight: 500;
+        color: var(--muted);
+        margin-top: 0.1rem;
+      }
+
+      .entry-list {
+        margin-top: 0.45rem;
+        padding-left: 1.15rem;
+        font-size: 0.86rem;
+        color: #334155;
+      }
+
+      .entry-list li {
+        margin-bottom: 0.2rem;
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.9rem;
+      }
+
+      .skill-box {
+        border: 1px solid var(--border);
+        border-radius: 0.5rem;
+        padding: 0.75rem 0.85rem;
+        background: #f8fafc;
+      }
+
+      .skill-box h3 {
+        font-size: 0.8rem;
+        font-weight: 700;
+        color: var(--ink);
+        margin-bottom: 0.35rem;
+      }
+
+      .skill-box p {
+        font-size: 0.8rem;
+        color: #334155;
+        line-height: 1.45;
+      }
+
+      .cert-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.65rem 1.15rem;
+      }
+
+      .cert-item {
+        padding-left: 0.65rem;
+        border-left: 2px solid #cbd5e1;
+        page-break-inside: avoid;
+      }
+
+      .cert-item.highlight {
+        border-left-color: var(--accent);
+      }
+
+      .cert-title {
+        font-size: 0.84rem;
+        font-weight: 600;
+        color: var(--ink);
+        line-height: 1.3;
+      }
+
+      .cert-meta {
+        font-size: 0.76rem;
+        color: var(--muted);
+        margin-top: 0.1rem;
+      }
+
+      .cert-id {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.7rem;
+        color: var(--accent);
+        margin-top: 0.15rem;
+        word-break: break-all;
+      }
+
+      @media (max-width: 700px) {
+        .sheet {
+          padding: 1.5rem 1.25rem;
+        }
+        .skills-grid,
+        .cert-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media print {
+        @page {
+          size: A4;
+          margin: 12mm 14mm;
+        }
+        body {
+          background: #ffffff;
+        }
+        .toolbar {
+          display: none !important;
+        }
+        .page-wrap {
+          padding: 0;
+        }
+        .sheet {
+          max-width: none;
+          border-radius: 0;
+          padding: 0;
+          box-shadow: none;
+        }
+        .skill-box {
+          background: #ffffff;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="toolbar" aria-label="Acciones del currículum">
+      <div class="toolbar-inner">
+        <span class="toolbar-brand">felipeandres.site / cv.html</span>
+        <div class="toolbar-actions">
+          <a href="/" class="btn btn-secondary">← Volver al Portafolio</a>
+          <button type="button" class="btn btn-primary" onclick="window.print()">
+            Imprimir / Guardar PDF
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main class="page-wrap">
+      <article class="sheet">
+        <header class="cv-header">
+          <h1 class="cv-name">Felipe Andrés Rojas Encalada</h1>
+          <p class="cv-title">Ingeniero en Ejecución Informática</p>
+          <div class="contact-grid">
+            <span>Región de Tarapacá, Chile</span>
+            <span><a href="mailto:felipe.rojas.encalada@gmail.com">felipe.rojas.encalada@gmail.com</a></span>
+            <span><a href="tel:+56966604735">+569-66604735</a></span>
+            <span><a href="https://felipeandres.site" target="_blank" rel="noreferrer">felipeandres.site</a></span>
+            <span><a href="https://www.linkedin.com/in/felipe-rojas-5803961a7/" target="_blank" rel="noreferrer">LinkedIn</a></span>
+            <span><a href="https://github.com/Felipe-ING-Rojas" target="_blank" rel="noreferrer">GitHub: Felipe-ING-Rojas</a></span>
+          </div>
+        </header>
+
+        <section>
+          <h2>Perfil Profesional</h2>
+          <p class="summary">
+            Ingeniero en Ejecución Informática con sólida base técnica en soporte de hardware, conectividad y
+            administración de infraestructura de redes. Experiencia en implementación de enlaces, configuración
+            de equipamiento de telecomunicaciones y resolución de incidencias en terreno. Orientado al
+            mantenimiento preventivo/correctivo de sistemas críticos y a la continuidad operativa de servicios
+            tecnológicos.
+          </p>
+        </section>
+
+        <section>
+          <h2>Experiencia Laboral</h2>
+
+          <div class="entry">
+            <div class="entry-top">
+              <span class="entry-role">Técnico en Redes y Telecomunicaciones</span>
+              <span class="entry-period">Junio 2026 – Presente</span>
+            </div>
+            <p class="entry-org">DAKER SYSTEMS SpA — Región de Tarapacá, Chile</p>
+            <ul class="entry-list">
+              <li>Implementación y mantenimiento de cableado estructurado UTP/FTP en terreno.</li>
+              <li>Despliegue y configuración de enlaces inalámbricos punto a punto y antenas Wi-Fi/Wi-Di.</li>
+              <li>Instalación y mantenimiento de sistemas Starlink en entornos operacionales y de faena.</li>
+              <li>Configuración de direccionamiento IP, pruebas de rendimiento y diagnóstico técnico en terreno.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-top">
+              <span class="entry-role">Práctica Profesional: Ingeniería en Ejecución Informática</span>
+              <span class="entry-period">Agosto 2025 – Octubre 2025</span>
+            </div>
+            <p class="entry-org">Centro Tecnológico Minero (CTM) - UNAP — Iquique, Chile</p>
+            <ul class="entry-list">
+              <li>Participación en Proyecto NEXUS mediante el desarrollo del módulo gestor de usuarios.</li>
+              <li>Optimización de componentes de backend para mejorar la estabilidad y desempeño del sistema.</li>
+              <li>Soporte técnico a entornos de desarrollo y pruebas.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Educación</h2>
+
+          <div class="entry">
+            <div class="entry-top">
+              <span class="entry-role">Titulado de Ingeniería en Ejecución Informática</span>
+              <span class="entry-period">2022 – 2025</span>
+            </div>
+            <p class="entry-org">Universidad Santo Tomás</p>
+          </div>
+
+          <div class="entry">
+            <div class="entry-top">
+              <span class="entry-role">Técnico de Nivel Medio</span>
+              <span class="entry-period">2011 – 2012</span>
+            </div>
+            <p class="entry-org">Liceo Luis Cruz Martínez</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Habilidades Técnicas</h2>
+          <div class="skills-grid">
+            <div class="skill-box">
+              <h3>Redes y Telecomunicaciones</h3>
+              <p>
+                Cableado estructurado, enlaces punto a punto, antenas Wi-Fi/Wi-Di, Starlink, switches, routers,
+                direccionamiento IP/subredes.
+              </p>
+            </div>
+            <div class="skill-box">
+              <h3>Soporte de Hardware y Sistemas</h3>
+              <p>
+                Mantenimiento preventivo/correctivo de PC, diagnóstico de fallas, Windows/Linux, periféricos.
+              </p>
+            </div>
+            <div class="skill-box">
+              <h3>Herramientas</h3>
+              <p>
+                Ofimática (Excel, Word), herramientas de medición y testeo de red.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Certificaciones y Diplomados</h2>
+          <div class="cert-grid">
+            <div class="cert-item highlight">
+              <p class="cert-title">AI Governance Professional Certification (AIGPC™)</p>
+              <p class="cert-meta">Certiprof® · Emitido: 18 nov 2026 · Vence: 17 nov 2029</p>
+              <p class="cert-id">ID: FLLWBLJJBJB-RGFJQGLJK-WQWQZQKKTZ</p>
+            </div>
+            <div class="cert-item">
+              <p class="cert-title">Diplomado en Formulación y Evaluación de Proyectos</p>
+              <p class="cert-meta">OTEC JCCD LTDA · 250 hrs / 332.5 hrs pedagógicas · 2026</p>
+            </div>
+            <div class="cert-item">
+              <p class="cert-title">Redes y Enrutamiento</p>
+              <p class="cert-meta">Instituto Profesional Santo Tomás · 2026</p>
+            </div>
+            <div class="cert-item">
+              <p class="cert-title">Seguridad Informática</p>
+              <p class="cert-meta">Instituto Profesional Santo Tomás · 198 hrs · 2026</p>
+            </div>
+            <div class="cert-item">
+              <p class="cert-title">Administración de Sistemas</p>
+              <p class="cert-meta">Instituto Profesional Santo Tomás · 198 hrs · 2026</p>
+            </div>
+            <div class="cert-item">
+              <p class="cert-title">Gestión de Proyectos Informáticos</p>
+              <p class="cert-meta">Instituto Profesional Santo Tomás · 2026</p>
+            </div>
+            <div class="cert-item">
+              <p class="cert-title">Soporte Informático</p>
+              <p class="cert-meta">Instituto Profesional Santo Tomás · 144 hrs · 2025</p>
+            </div>
+            <div class="cert-item">
+              <p class="cert-title">Programación Avanzada y Básica</p>
+              <p class="cert-meta">Instituto Profesional Santo Tomás · 2025</p>
+            </div>
+            <div class="cert-item">
+              <p class="cert-title">Diseño Básico de Software</p>
+              <p class="cert-meta">Instituto Profesional Santo Tomás · 162 hrs · 2025</p>
+            </div>
+          </div>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>

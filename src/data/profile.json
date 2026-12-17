@@ -1,0 +1,198 @@
+{
+  "name": "Felipe Andrés Rojas Encalada",
+  "shortName": "Felipe Rojas",
+  "title": "Ingeniero en Ejecución Informática",
+  "location": "Región de Tarapacá, Chile",
+  "email": "felipe.rojas.encalada@gmail.com",
+  "phone": "+569-66604735",
+  "linkedin": "https://www.linkedin.com/in/felipe-rojas-5803961a7/",
+  "github": "https://github.com/Felipe-ING-Rojas",
+  "website": "https://felipeandres.site",
+  "summary": "Ingeniero en Ejecución Informática con sólida base técnica en soporte de hardware, conectividad y administración de infraestructura de redes. Experiencia en implementación de enlaces, configuración de equipamiento de telecomunicaciones y resolución de incidencias en terreno. Orientado al mantenimiento preventivo/correctivo de sistemas críticos y a la continuidad operativa de servicios tecnológicos.",
+  "education": [
+    {
+      "id": "edu-ust",
+      "institution": "Universidad Santo Tomás",
+      "degree": "Titulado de Ingeniería en Ejecución Informática",
+      "period": "2022 – 2025",
+      "details": "Formación integral en arquitectura de sistemas, redes de datos, seguridad informática, administración de infraestructura y desarrollo de software."
+    },
+    {
+      "id": "edu-llcm",
+      "institution": "Liceo Luis Cruz Martínez",
+      "degree": "Técnico de Nivel Medio",
+      "period": "2011 – 2012",
+      "details": "Base técnica aplicada a operación, diagnóstico y mantenimiento de equipamiento."
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-daker",
+      "company": "DAKER SYSTEMS SpA",
+      "location": "Región de Tarapacá, Chile",
+      "role": "Técnico en Redes y Telecomunicaciones",
+      "period": "Junio 2026 – Presente",
+      "current": true,
+      "summary": "Implementación, mantención y diagnóstico en terreno de infraestructura de conectividad y telecomunicaciones para entornos operacionales y de faena.",
+      "highlights": [
+        "Instalación y certificación de cableado estructurado UTP/FTP.",
+        "Despliegue y alineación de enlaces inalámbricos punto a punto y antenas Wi-Fi/Wi-Di.",
+        "Instalación y mantenimiento de sistemas Starlink en entornos operacionales y faena.",
+        "Configuración de direccionamiento IP, pruebas de rendimiento y diagnóstico de fallas en terreno."
+      ],
+      "tags": ["UTP/FTP", "Enlaces PtP", "Wi-Fi/Wi-Di", "Starlink", "Direccionamiento IP"]
+    },
+    {
+      "id": "exp-ctm",
+      "company": "Centro Tecnológico Minero (CTM) - UNAP",
+      "location": "Iquique, Chile",
+      "role": "Práctica Profesional: Ingeniería en Ejecución Informática",
+      "period": "Agosto 2025 – Octubre 2025",
+      "current": false,
+      "summary": "Desarrollo y optimización de módulos de software en el marco del Proyecto NEXUS y soporte técnico a entornos de desarrollo y pruebas.",
+      "highlights": [
+        "Desarrollo del módulo gestor de usuarios en el Proyecto NEXUS.",
+        "Optimización de componentes de backend orientados a estabilidad y rendimiento.",
+        "Soporte técnico continuo a entornos de desarrollo, integración y pruebas."
+      ],
+      "tags": ["Proyecto NEXUS", "Backend", "Gestión de Usuarios", "QA & Entornos"]
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-networks",
+      "group": "Redes y Telecomunicaciones",
+      "accent": "cyan",
+      "items": [
+        "Cableado estructurado",
+        "Enlaces punto a punto",
+        "Antenas Wi-Fi/Wi-Di",
+        "Starlink",
+        "Switches",
+        "Routers",
+        "Direccionamiento IP / Subredes"
+      ]
+    },
+    {
+      "id": "skill-hardware",
+      "group": "Soporte de Hardware y Sistemas",
+      "accent": "emerald",
+      "items": [
+        "Mantenimiento preventivo y correctivo de PC",
+        "Diagnóstico de fallas",
+        "Windows / Linux",
+        "Periféricos"
+      ]
+    },
+    {
+      "id": "skill-tools",
+      "group": "Herramientas",
+      "accent": "cyan",
+      "items": [
+        "Ofimática (Excel, Word)",
+        "Herramientas de medición y testeo de red"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-aigpc",
+      "title": "AI Governance Professional Certification (AIGPC™)",
+      "issuer": "Certiprof®",
+      "category": "IA y Gobernanza",
+      "year": 2026,
+      "hours": null,
+      "issuedAt": "18 nov 2026",
+      "expiresAt": "17 nov 2029",
+      "credentialId": "FLLWBLJJBJB-RGFJQGLJK-WQWQZQKKTZ"
+    },
+    {
+      "id": "cert-diplomado-proyectos",
+      "title": "Diplomado en Formulación y Evaluación de Proyectos",
+      "issuer": "OTEC JCCD LTDA",
+      "category": "Gestión y Proyectos",
+      "year": 2026,
+      "hours": "250 hrs / 332.5 hrs pedagógicas",
+      "issuedAt": "2026",
+      "expiresAt": null,
+      "credentialId": null
+    },
+    {
+      "id": "cert-redes-enrutamiento",
+      "title": "Redes y Enrutamiento",
+      "issuer": "Instituto Profesional Santo Tomás",
+      "category": "Redes y Seguridad",
+      "year": 2026,
+      "hours": null,
+      "issuedAt": "2026",
+      "expiresAt": null,
+      "credentialId": null
+    },
+    {
+      "id": "cert-seguridad-informatica",
+      "title": "Seguridad Informática",
+      "issuer": "Instituto Profesional Santo Tomás",
+      "category": "Redes y Seguridad",
+      "year": 2026,
+      "hours": "198 hrs",
+      "issuedAt": "2026",
+      "expiresAt": null,
+      "credentialId": null
+    },
+    {
+      "id": "cert-admin-sistemas",
+      "title": "Administración de Sistemas",
+      "issuer": "Instituto Profesional Santo Tomás",
+      "category": "Sistemas y Soporte",
+      "year": 2026,
+      "hours": "198 hrs",
+      "issuedAt": "2026",
+      "expiresAt": null,
+      "credentialId": null
+    },
+    {
+      "id": "cert-gestion-proyectos",
+      "title": "Gestión de Proyectos Informáticos",
+      "issuer": "Instituto Profesional Santo Tomás",
+      "category": "Gestión y Proyectos",
+      "year": 2026,
+      "hours": null,
+      "issuedAt": "2026",
+      "expiresAt": null,
+      "credentialId": null
+    },
+    {
+      "id": "cert-soporte-informatico",
+      "title": "Soporte Informático",
+      "issuer": "Instituto Profesional Santo Tomás",
+      "category": "Sistemas y Soporte",
+      "year": 2025,
+      "hours": "144 hrs",
+      "issuedAt": "2025",
+      "expiresAt": null,
+      "credentialId": null
+    },
+    {
+      "id": "cert-programacion",
+      "title": "Programación Avanzada y Básica",
+      "issuer": "Instituto Profesional Santo Tomás",
+      "category": "Desarrollo",
+      "year": 2025,
+      "hours": null,
+      "issuedAt": "2025",
+      "expiresAt": null,
+      "credentialId": null
+    },
+    {
+      "id": "cert-diseno-software",
+      "title": "Diseño Básico de Software",
+      "issuer": "Instituto Profesional Santo Tomás",
+      "category": "Desarrollo",
+      "year": 2025,
+      "hours": "162 hrs",
+      "issuedAt": "2025",
+      "expiresAt": null,
+      "credentialId": null
+    }
+  ]
+}

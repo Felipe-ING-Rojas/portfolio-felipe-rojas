@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-12-17T14:25:34.000Z",
+  "notionProjects": [
+    {
+      "id": "439bcc66-159c-81b4-b358-c0b42678affc",
+      "name": "Sistema NEXUS — Módulo Gestor de Usuarios",
+      "description": "Desarrollo e implementación del módulo gestor de usuarios para el proyecto NEXUS (CTM - UNAP), optimizando componentes de backend, control de accesos y soporte a entornos de desarrollo y pruebas.",
+      "status": "Publicado",
+      "technologies": ["Node.js", "JavaScript", "SQL", "REST API"],
+      "demoUrl": "https://felipeandres.site",
+      "githubUrl": "https://github.com/Felipe-ING-Rojas",
+      "featured": true,
+      "coverUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80"
+    }
+  ],
+  "githubRepos": [
+    {
+      "name": "portfolio-felipe-rojas",
+      "description": "Portafolio profesional con React, Three.js, sincronización automatizada de GitHub & Notion y formulario en Supabase.",
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "html_url": "https://github.com/Felipe-ING-Rojas/portfolio-felipe-rojas",
+      "homepage": "https://felipeandres.site",
+      "updated_at": "2026-12-17T14:25:34.000Z",
+      "isPrivate": false
+    }
+  ]
+}
